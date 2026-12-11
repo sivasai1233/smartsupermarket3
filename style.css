@@ -1,0 +1,25 @@
+/* Smart Supermarket Sales Management System - Custom Styles */
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+.fade-in {
+  animation: fadeIn 0.25s ease-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media print {
+  body * { visibility: hidden; }
+  #invoicePrintArea, #invoicePrintArea * { visibility: visible; }
+  #invoicePrintArea {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: #fff !important;
+    color: #000 !important;
+    padding: 24px;
+  }
+  .no-print { display: none !important; }
+}
